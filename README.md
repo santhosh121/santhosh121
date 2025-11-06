@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Santhosh Swargam
 
-<!--
-**santhosh121/santhosh121** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Data Scientist & ML Engineer | Databricks Lakehouse | MLOps | Generative AI**
 
-Here are some ideas to get you started:
+I build **end-to-end production-grade ML systems** that create measurable business impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 Skills & Focus
+- Databricks Lakehouse (Delta, DLT, Feature Store)
+- MLflow, CI/CD, Automated Retraining Pipelines
+- Model Monitoring & Observability (Drift / Performance)
+- Generative AI & Agentic Workflows
+
+
+📫 Connect with me on LinkedIn:  
+[https://linkedin.com/in/santhosh-swargam](https://www.linkedin.com/in/ssanthosh121/)
+
+
